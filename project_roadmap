@@ -1,0 +1,39 @@
+## Project Title
+DriveWise: Price Intelligence, Market Segmentation
+and Smart Recommendations for the UK Used Car Market.
+
+# DriveWise – Data Loading and Initial Inspection
+
+## Objective
+The objective of this notebook is to:
+
+1. Import required Python libraries.
+2. Load all 11 CSV files.
+3. Inspect individual datasets.
+4. Combine all CSV files into one DataFrame.
+5. Understand dataset structure and data types.
+6. Check missing values and duplicate records.
+7. Generate an initial statistical summary.
+
+## Dataset
+UK Used Car Market Dataset containing 11 CSV files.
+
+# DriveWise – Data Cleaning and Preprocessing
+
+## Objective
+
+The objective of this notebook is to clean the
+combined UK used car dataset.
+
+### Tasks
+
+1. Load the combined dataset.
+2. Inspect missing values.
+3. Handle duplicate records.
+4. Handle invalid values.
+5. Correct data types.
+6. Standardize categorical values.
+7. Detect and analyse outliers.
+8. Handle missing values.
+9. Validate the cleaned dataset.
+10. Save the cleaned dataset.
