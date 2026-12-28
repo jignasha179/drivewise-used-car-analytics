@@ -1,0 +1,191 @@
+Feature,SHAP Importance
+cat__model_i8,4444.596
+cat__model_california,3711.06
+cat__transmission_manual,3350.2231
+cat__model_g class,3174.9197
+cat__model_caravelle,2196.6565
+num__year,1967.8497
+num__mpg,1911.3262
+num__enginesize,1888.3649
+cat__model_8 series,1800.8301
+cat__model_rs4,1735.5898
+num__mileage,1686.4763
+cat__model_s class,1637.5714
+cat__model_caddy maxi life,1436.7258
+num__tax,1318.4479
+cat__model_x5,1280.5721
+cat__model_caddy life,1227.4539
+cat__model_7 series,1192.1027
+cat__model_gls class,1137.8658
+cat__model_sq5,1082.8109
+cat__model_x7,1067.6597
+cat__model_rs5,1035.9398
+cat__model_adam,1034.9224
+cat__transmission_automatic,1031.2966
+cat__model_sq7,978.3944
+cat__model_x4,945.78644
+cat__model_viva,918.6511
+cat__model_glb class,907.47614
+cat__model_x6,848.92474
+cat__model_m3,841.28613
+cat__model_meriva,838.1421
+cat__model_q5,823.5739
+cat__model_r8,773.63605
+cat__model_gle class,769.7094
+cat__model_cl class,765.4774
+cat__model_q3,765.4033
+cat__model_yaris,747.79004
+cat__model_q8,712.89307
+cat__model_rs6,707.32733
+cat__model_corsa,697.7236
+cat__model_s3,688.33716
+cat__model_m2,677.7661
+cat__model_insignia,672.18665
+cat__model_q2,668.48926
+cat__model_combo life,653.3877
+cat__model_6 series,637.9847
+cat__model_b-max,630.79285
+cat__model_amarok,626.5459
+cat__model_up,618.71326
+cat__model_antara,599.44543
+cat__model_tt,585.19037
+cat__model_ka,583.41705
+cat__model_hilux,579.0193
+cat__model_a5,574.8183
+cat__model_mondeo,566.3998
+cat__model_sl class,565.47577
+cat__model_a class,563.05347
+cat__model_cla class,559.9488
+cat__model_octavia,556.2494
+cat__model_supra,550.6903
+cat__model_s4,534.4413
+cat__model_a8,495.22574
+cat__model_touareg,490.69888
+cat__model_kodiaq,468.73898
+cat__model_vivaro,464.60455
+cat__model_v class,462.50336
+cat__model_rapid,459.5244
+cat__model_ka+,456.5515
+cat__model_q7,454.3187
+cat__model_cls class,448.98648
+cat__model_m4,447.91205
+cat__model_2 series,437.7773
+cat__model_c-hr,437.24005
+cat__fueltype_hybrid,426.97275
+cat__model_a3,423.75858
+cat__model_gt86,423.41913
+cat__model_gtc,420.1155
+cat__model_gl class,402.84442
+cat__model_puma,386.35345
+cat__model_c-max,374.4573
+cat__model_scala,364.65735
+cat__model_zafira,362.2588
+cat__model_jetta,345.47662
+cat__model_golf sv,332.4048
+cat__model_touran,325.60043
+cat__model_agila,321.47418
+cat__model_e class,312.45886
+cat__model_astra,308.26822
+cat__model_tiguan,300.94806
+cat__model_citigo,298.92935
+cat__model_glc class,296.27344
+cat__model_avensis,294.42798
+cat__model_fabia,290.94852
+cat__model_a7,277.47675
+cat__model_land cruiser,277.01874
+cat__model_x3,276.80307
+cat__model_aygo,268.77893
+cat__model_crossland x,268.3849
+cat__model_cc,265.57364
+cat__model_polo,261.63452
+cat__transmission_semi-auto,261.3467
+cat__model_a4,257.41174
+cat__model_rs3,240.84612
+cat__model_tourneo custom,239.87025
+cat__model_m class,227.99426
+cat__model_5 series,224.03787
+cat__model_camry,206.98636
+cat__model_karoq,205.76012
+cat__model_tiguan allspace,200.68462
+cat__model_x1,188.78535
+cat__model_kuga,182.70926
+cat__model_a6,182.50063
+cat__model_mokka x,181.72765
+cat__model_1 series,179.38452
+cat__model_t-roc,170.98343
+cat__model_x2,170.93604
+cat__model_prius,164.26334
+cat__model_t-cross,157.93471
+cat__model_c class,147.76521
+cat__model_scirocco,146.83011
+cat__model_galaxy,144.20456
+cat__fueltype_diesel,136.10196
+cat__model_edge,134.81038
+cat__model_sharan,127.885864
+cat__model_ecosport,123.74318
+cat__model_grand c-max,119.810745
+cat__model_mokka,114.74218
+cat__model_fiesta,112.93205
+cat__model_yeti outdoor,108.60894
+cat__model_zafira tourer,107.21717
+cat__model_focus,97.37606
+cat__fueltype_petrol,91.64287
+cat__model_arteon,90.115456
+cat__model_grandland x,88.74404
+cat__model_s-max,87.81708
+cat__model_gla class,87.20867
+cat__model_auris,83.60424
+cat__model_a1,74.84269
+cat__model_3 series,74.47263
+cat__model_superb,74.23578
+cat__model_corolla,71.25996
+cat__model_verso,69.84545
+cat__model_kamiq,65.9691
+cat__model_4 series,60.977543
+cat__model_b class,44.825638
+cat__model_passat,42.18999
+cat__model_shuttle,40.832108
+cat__model_mustang,37.754257
+cat__model_z4,31.250893
+cat__model_golf,30.962666
+cat__model_grand tourneo connect,24.558186
+cat__model_beetle,21.287859
+cat__model_m5,18.798866
+cat__model_x-class,7.2836266
+cat__model_slk,3.1767106
+cat__model_rav4,2.9440486
+cat__fueltype_other,1.4463878
+cat__model_yeti,1.3970008
+cat__model_s8,0.5383264
+cat__model_m6,0.05605078
+cat__model_ampera,0.054237463
+cat__model_z3,0.046583764
+cat__fueltype_electric,0.003575447
+cat__model_caddy,0.0
+cat__model_220,0.0
+cat__model_230,0.0
+cat__model_200,0.0
+cat__model_eos,0.0
+cat__model_clk,0.0
+cat__model_cascada,0.0
+cat__model_caddy maxi,0.0
+cat__model_fox,0.0
+cat__model_escort,0.0
+cat__model_iq,0.0
+cat__model_kadjar,0.0
+cat__model_roomster,0.0
+cat__model_ranger,0.0
+cat__model_r class,0.0
+cat__model_proace verso,0.0
+cat__model_fusion,0.0
+cat__model_i3,0.0
+cat__model_rs7,0.0
+cat__model_s5,0.0
+cat__model_transit tourneo,0.0
+cat__model_tourneo connect,0.0
+cat__model_streetka,0.0
+cat__model_tigra,0.0
+cat__model_vectra,0.0
+cat__model_urban cruiser,0.0
+cat__model_verso-s,0.0
+cat__transmission_other,0.0
